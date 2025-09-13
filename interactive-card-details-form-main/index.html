@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+  
+  <title>Frontend Mentor | Interactive card details form</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+<main class="page">
+  <!-- LEFT GRADIENT (30%) -->
+  <section class="left">
+    <div class="card-wrap">
+      <!-- FRONT CARD -->
+      <div class="card front-view">
+        <div class="sphere">
+          <div class="big-C"></div>
+          <div class="small-C"></div>
+        </div>
+        <div class="card-element">
+          <p class="card-num">0000 0000 0000 0000</p>
+          <div class="name-id">
+            <span id="name">Jane Appleseed</span>
+            <span id="id"> 00/00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- BACK CARD -->
+      <div class="card back-view">
+        <div class="black-strip"></div>
+        <div class="ccc">
+          <span id="ccc-display">000</span>
+        </div>
+        <div class="strips-deco">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RIGHT-FORM (70%) -->
+  <section class="right">
+    <div class="form-wrap">
+      <form action="">
+        <div class="field">
+          <label for="holder-name">CARDHOLDER NAME</label>
+          <input type="text" id="holder-name" name="holder-name" autocomplete="off" placeholder="e.g. Jane Appleseed">
+          <p class="error" id="name-error"></p>
+        </div>
+        <div class="field">
+          <label for="card-number">CARD NUMBER</label>
+          <input type="number" name="card-number" inputmode="numeric" autocomplete="off" id="card-number" placeholder="e.g. 1234 5678 9123 0000s">
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="mm-yy">EXP.DATE (MM/YY)</label>
+            <div class="mm-yy-row">
+              <input type="num" id="mm-yy" name="mm-yy" placeholder="MM" inputmode="numeric" maxlength="2">
+              <input type="num" id="mm-yy" name="mm-yy" placeholder="YY" inputmode="numeric" maxlength="2">
+            </div>
+            <p class="error" id="name-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="cvc">CVC</label>
+            <input type="num" id="cvc" name="cvc" placeholder="e.g. 123" maxlength="3" inputmode="numeric">
+            <p class="error" id="name-error"></p>
+          </div>
+        </div>
+
+        <button class="btn" type="submit">Confirm</button>
+      </form>
+
+      <!-- COMPLETE STATE -->
+
+      <div class="success" id="success" hidden>
+        <div class="success-icon">/</div>
+        <h2>Thank you!</h2>
+        <p> We've added your card details</p>
+        <button class="btn" id="Continue">Continue</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+  <!-- 0000 0000 0000 0000
+  Jane Appleseed
+  00/00
+
+  000
+
+  Cardholder Name
+  e.g. Jane Appleseed
+
+  Card Number
+  e.g. 1234 5678 9123 0000
+
+  Exp. Date (MM/YY)
+  MM
+  YY
+
+  CVC
+  e.g. 123
+
+  Confirm -->
+
+  <!-- Completed state start
+
+  Thank you!
+  We've added your card details
+  Continue -->
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Shifawu Bello</a>.
+  </div>
+</body>
+</html>
